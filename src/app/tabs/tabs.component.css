@@ -1,0 +1,43 @@
+/* Style for Tabs */
+.tabs {
+    display: flex;
+    border-bottom: 2px solid #ddd;
+}
+
+.tab {
+    margin-top: 2rem;
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    border-bottom: none;
+    background: none;
+    margin-right: 5px;
+    transition: all 0.3s ease-in-out;
+}
+
+.tab.active {
+    background: none;
+    border-bottom: 3px solid black;
+    font-weight: bold;
+}
+
+/* Style for Content */
+.content {
+    
+    padding: 20px;
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+}
+.content div {
+    display: flex;
+}
+.content div p {
+    margin: 2rem;
+    font-size: 0.75rem;
+}
+svg {
+    margin: 1.5rem;
+    width: 20rem;
+}

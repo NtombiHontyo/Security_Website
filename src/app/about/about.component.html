@@ -1,0 +1,28 @@
+<section class="top-part">
+    <img src="assets/chains.jpg" alt="chain picture">
+    <div class="top-section">
+        <h2>Protecting the Eastern Cape with Trusted, Local Security and Cleaning Solutions</h2>
+        <p>At AK Security and Cleaning, based in the heart of the Eastern Cape, we specialize in delivering top-tier
+            security and cleaning solutions designed to meet the unique needs of our local communities. Our team is
+            dedicated to ensuring both residential and commercial clients feel safe and secure with our comprehensive
+            range of services, from advanced surveillance systems and personalized security consultations to thorough
+            cleaning services. With years of experience and a deep understanding of the specific challenges in our
+            region, we bring unparalleled expertise and local knowledge to every project.</p>
+        
+    </div>
+</section>
+<section class="vandm">
+    <div class="towns" *ngFor="let town of visionAndMission">
+        <h3>{{town.headingName}}</h3>
+        <p>{{town.desc}}</p>
+    </div>
+</section>
+<div class="values-part">
+    <h2 class="parentH">Our Values</h2>
+    <ngb-carousel [showNavigationArrows]="showNavigationArrows" [showNavigationIndicators]="showNavigationIndicators">
+        <ng-template ngbSlide *ngFor="let value of values">
+            <h2>{{value.value}}</h2>
+            <p>{{value.desc}}</p>
+        </ng-template>
+    </ngb-carousel>
+</div>

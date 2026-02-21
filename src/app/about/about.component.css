@@ -1,0 +1,54 @@
+.values-part {
+    background-image: url("/assets/moon_bg.jpg");
+    height: 30rem;
+    background-size: cover;
+    text-align: center;
+    color: aliceblue;
+    display: flex;
+  flex-direction: column;   /* stack top → bottom */
+  justify-content: center;  /* vertical centering */
+  align-items: center;
+}
+.parentH {
+    font-family: "Rouge Script", cursive;
+    font-weight: 600;
+    font-size: 3rem;
+}
+.top-part {
+    display: flex;
+    margin-top: 2rem;
+    padding: 2rem;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+}
+.top-part img {
+    width: 35vw;
+    height: 50vh;
+    align-self: center;
+    margin-right: 1rem;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5); 
+    border-radius: 0.5rem;
+}
+.vandm {
+    display: flex;
+    margin: 2rem;
+    margin-left: 4rem;
+    margin-right: 4rem;
+}
+.vandm .towns h3 {
+    font-family: "Rouge Script", cursive;
+    font-weight: 600;
+}
+.vandm .towns {
+    padding: 2rem;
+    margin: 0 auto;
+    color: white;
+    text-align: center;
+    height: 50vh;
+    width: 25vw;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5); 
+    font-size: 1.3rem;
+}
+.top-part div {
+    margin-right: 2rem;
+    margin-top: 2rem;
+}

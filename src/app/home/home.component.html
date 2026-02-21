@@ -1,0 +1,12 @@
+<ngb-carousel [showNavigationArrows]="showNavigationArrows" [showNavigationIndicators]="showNavigationIndicators">
+    <ng-template ngbSlide *ngFor="let image of images">
+        <div class="carousel-wrapper">
+            <img class="slider-image" src="assets/{{image.name}}" alt="carousel image">
+            <div class="caption">
+                <h2>{{image.heading}}</h2>
+                <p>{{image.caption}}</p>
+            </div>
+        </div>
+    </ng-template>
+</ngb-carousel>
+

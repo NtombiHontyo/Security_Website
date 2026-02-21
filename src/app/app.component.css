@@ -1,0 +1,71 @@
+.top-background {
+    background-color: black;
+    height: 6vw;
+}
+.main-container {
+    width: 85vw;
+    margin: 0 auto;
+    margin-top: -2rem;
+}
+header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr 2fr 2fr;
+    background-color: white;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    
+}
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: 3/5;
+}
+.company-logo {
+    width:10vw;
+    grid-column: 1/2;
+    margin: 0.7rem;
+}
+ul {
+   list-style-type: none;
+   display: flex;
+}
+li {
+    margin-left: 1rem;
+}
+li a {
+    color: black;
+    font-size: 1.5vw;
+    font-family: "Noto Sans", serif;
+}
+li a:hover{
+    color: grey;
+}
+a {
+    text-decoration: none;
+    font-family: "Noto Sans", serif;
+}
+
+
+
+.socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vw;
+    background-color: black;
+}
+.socials img {
+    width: 4vw;
+    height: 4vw;
+    margin-left: 3rem;
+}
+.footer-bottom {
+    height: 4vw;
+    text-align: center;
+    color: white;
+    background-color: grey;
+    padding-top: 1rem;
+}
+.footer-bottom a {
+    color: black;
+}

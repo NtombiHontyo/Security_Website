@@ -1,0 +1,134 @@
+<div class="tabs">
+  <div
+    *ngFor="let tab of tabs"
+    class="tab"
+    [class.active]="activeTab === tab.id"
+    (click)="selectTab(tab.id)"
+  >
+    {{ tab.name }}
+  </div>
+</div>
+<div class="content" *ngIf="activeTab === 'security'">
+  <div>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+      <!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+      <path
+        d="M246.9 14.1C234 15.2 224 26 224 39c0 13.8 11.2 25 25 25l151 0c8.8 0 16-7.2 16-16l0-30.6C416 8 408 .7 398.7 1.4L246.9 14.1zM240 112c0 44.2 35.8 80 80 80s80-35.8 80-80c0-5.5-.6-10.8-1.6-16L241.6 96c-1 5.2-1.6 10.5-1.6 16zM72 224c-22.1 0-40 17.9-40 40s17.9 40 40 40l152 0 0 89.4L386.8 230.5c-13.3-4.3-27.3-6.5-41.6-6.5L240 224 72 224zm345.7 20.9L246.6 416 416 416l0-46.3 53.6 90.6c11.2 19 35.8 25.3 54.8 14.1s25.3-35.8 14.1-54.8L462.3 290.8c-11.2-18.9-26.6-34.5-44.6-45.9zM224 448l0 32c0 17.7 14.3 32 32 32l128 0c17.7 0 32-14.3 32-32l0-32-192 0z"
+      />
+    </svg>
+    <p>
+      AK’s security guard feature ensures reliable, professionally trained
+      personnel are deployed to protect people, property, and assets with
+      vigilance and integrity. Each guard undergoes rigorous screening and
+      specialised training to respond effectively to incidents, enforce safety
+      protocols, and provide a visible deterrent to threats. With a focus on
+      customer-specific needs, AK Security’s guards offer both proactive patrols
+      and rapid response support, giving clients peace of mind through enhanced
+      on-site protection and trusted, consistent service.
+    </p>
+  </div>
+  <div>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+      <!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+      <path
+        d="M0 128C0 92.7 28.7 64 64 64l256 0c35.3 0 64 28.7 64 64l0 256c0 35.3-28.7 64-64 64L64 448c-35.3 0-64-28.7-64-64L0 128zM559.1 99.8c10.4 5.6 16.9 16.4 16.9 28.2l0 256c0 11.8-6.5 22.6-16.9 28.2s-23 5-32.9-1.6l-96-64L416 337.1l0-17.1 0-128 0-17.1 14.2-9.5 96-64c9.8-6.5 22.4-7.2 32.9-1.6z"
+      />
+    </svg>
+    <p>
+      AK Security’s CCTV Monitoring service provides continuous, real-time
+      surveillance to enhance site safety and deter incidents before they
+      escalate. Using advanced camera systems monitored by trained
+      professionals, the service ensures that suspicious activity is detected
+      quickly and responded to appropriately. This proactive approach not only
+      supports incident prevention but also delivers detailed visual records,
+      giving clients greater peace of mind and a dependable layer of security
+      for their property and personnel.
+    </p>
+  </div>
+  <div>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+      <!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+      <path
+        d="M224 0c-17.7 0-32 14.3-32 32l0 19.2C119 66 64 130.6 64 208l0 18.8c0 47-17.3 92.4-48.5 127.6l-7.4 8.3c-8.4 9.4-10.4 22.9-5.3 34.4S19.4 416 32 416l384 0c12.6 0 24-7.4 29.2-18.9s3.1-25-5.3-34.4l-7.4-8.3C401.3 319.2 384 273.9 384 226.8l0-18.8c0-77.4-55-142-128-156.8L256 32c0-17.7-14.3-32-32-32zm45.3 493.3c12-12 18.7-28.3 18.7-45.3l-64 0-64 0c0 17 6.7 33.3 18.7 45.3s28.3 18.7 45.3 18.7s33.3-6.7 45.3-18.7z"
+      />
+    </svg>
+    <p>
+      AK Security’s Alarms and Controls service offers smart, reliable systems
+      designed to detect unauthorized entry and alert the right people
+      instantly. Integrated with advanced sensors and control panels, the
+      solution enables real-time monitoring, rapid response coordination, and
+      easy user management. With intuitive controls and seamless alarm
+      activation, clients benefit from enhanced protection, faster incident
+      awareness, and greater peace of mind knowing their premises are
+      continuously safeguarded.
+    </p>
+  </div>
+  <div>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+      <!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+      <path
+        d="M112 24c0-13.3-10.7-24-24-24S64 10.7 64 24l0 72L48 96C21.5 96 0 117.5 0 144L0 300.1c0 12.7 5.1 24.9 14.1 33.9l3.9 3.9c9 9 14.1 21.2 14.1 33.9L32 464c0 26.5 21.5 48 48 48l224 0c26.5 0 48-21.5 48-48l0-92.1c0-12.7 5.1-24.9 14.1-33.9l3.9-3.9c9-9 14.1-21.2 14.1-33.9L384 144c0-26.5-21.5-48-48-48l-16 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l-32 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l-48 0 0-72zm0 136l160 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-160 0c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 64l160 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-160 0c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 64l160 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-160 0c-8.8 0-16-7.2-16-16s7.2-16 16-16z"
+      />
+    </svg>
+    <p>
+      AK Security’s Two-Way Radios for Communications provide dependable,
+      instant voice connectivity that keeps teams coordinated and responsive in
+      any situation. Rugged and easy to use, these radios enable clear
+      communication between security personnel, supporting faster
+      decision-making and safer operations across large sites or high-demand
+      environments. With reliable range and durable design, AK Security’s
+      two-way radio solutions enhance teamwork, situational awareness, and
+      real-time coordination for maximum effectiveness in the field.
+    </p>
+  </div>
+</div>
+
+<div class="content" *ngIf="activeTab === 'cleaning'">
+  <div>
+
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+        <!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+        <path
+          d="M48 0C21.5 0 0 21.5 0 48L0 464c0 26.5 21.5 48 48 48l96 0 0-80c0-26.5 21.5-48 48-48s48 21.5 48 48l0 80 96 0c26.5 0 48-21.5 48-48l0-416c0-26.5-21.5-48-48-48L48 0zM64 240c0-8.8 7.2-16 16-16l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32zm112-16l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32c0-8.8 7.2-16 16-16zm80 16c0-8.8 7.2-16 16-16l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32zM80 96l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32c0-8.8 7.2-16 16-16zm80 16c0-8.8 7.2-16 16-16l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32zM272 96l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32c0-8.8 7.2-16 16-16z"
+        />
+      </svg>
+      <p>
+        AK Cleaning’s cleaning service for municipal and government offices delivers professional, reliable janitorial solutions tailored to the unique needs of public-sector environments. With trained staff, effective cleaning protocols, and a focus on hygiene and presentation, the service maintains clean, welcoming workspaces that support productivity and reflect the standards expected of government facilities. From daily upkeep to specialised sanitation tasks, AK Cleaning ensures municipal offices are consistently tidy, safe, and well-maintained for both employees and the public.
+      </p>
+  </div>
+  <div>
+
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512">
+        <!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+        <path
+          d="M192 48c0-26.5 21.5-48 48-48L400 0c26.5 0 48 21.5 48 48l0 464-80 0 0-80c0-26.5-21.5-48-48-48s-48 21.5-48 48l0 80-80 0 0-464zM48 96l112 0 0 416L48 512c-26.5 0-48-21.5-48-48L0 320l80 0c8.8 0 16-7.2 16-16s-7.2-16-16-16L0 288l0-64 80 0c8.8 0 16-7.2 16-16s-7.2-16-16-16L0 192l0-48c0-26.5 21.5-48 48-48zm544 0c26.5 0 48 21.5 48 48l0 48-80 0c-8.8 0-16 7.2-16 16s7.2 16 16 16l80 0 0 64-80 0c-8.8 0-16 7.2-16 16s7.2 16 16 16l80 0 0 144c0 26.5-21.5 48-48 48l-112 0 0-416 112 0zM312 64c-8.8 0-16 7.2-16 16l0 24-24 0c-8.8 0-16 7.2-16 16l0 16c0 8.8 7.2 16 16 16l24 0 0 24c0 8.8 7.2 16 16 16l16 0c8.8 0 16-7.2 16-16l0-24 24 0c8.8 0 16-7.2 16-16l0-16c0-8.8-7.2-16-16-16l-24 0 0-24c0-8.8-7.2-16-16-16l-16 0z"
+        />
+      </svg>
+      <p>
+        AK Cleaning’s cleaning service for hospitals and clinics provides specialised, high-standard hygiene solutions designed to meet the strict requirements of healthcare environments. Using trained staff, approved cleaning methods, and infection-control protocols, the service helps maintain sterile, safe, and healthy spaces for patients, staff, and visitors. With a strong focus on detail and reliability, AK Cleaning supports healthcare facilities in delivering quality care within clean, compliant, and well-maintained premises.
+      </p>
+  </div>
+  <div>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512">
+        <!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+        <path
+          d="M320 32c-8.1 0-16.1 1.4-23.7 4.1L15.8 137.4C6.3 140.9 0 149.9 0 160s6.3 19.1 15.8 22.6l57.9 20.9C57.3 229.3 48 259.8 48 291.9l0 28.1c0 28.4-10.8 57.7-22.3 80.8c-6.5 13-13.9 25.8-22.5 37.6C0 442.7-.9 448.3 .9 453.4s6 8.9 11.2 10.2l64 16c4.2 1.1 8.7 .3 12.4-2s6.3-6.1 7.1-10.4c8.6-42.8 4.3-81.2-2.1-108.7C90.3 344.3 86 329.8 80 316.5l0-24.6c0-30.2 10.2-58.7 27.9-81.5c12.9-15.5 29.6-28 49.2-35.7l157-61.7c8.2-3.2 17.5 .8 20.7 9s-.8 17.5-9 20.7l-157 61.7c-12.4 4.9-23.3 12.4-32.2 21.6l159.6 57.6c7.6 2.7 15.6 4.1 23.7 4.1s16.1-1.4 23.7-4.1L624.2 182.6c9.5-3.4 15.8-12.5 15.8-22.6s-6.3-19.1-15.8-22.6L343.7 36.1C336.1 33.4 328.1 32 320 32zM128 408c0 35.3 86 72 192 72s192-36.7 192-72L496.7 262.6 354.5 314c-11.1 4-22.8 6-34.5 6s-23.5-2-34.5-6L143.3 262.6 128 408z"
+        />
+      </svg>
+      <p>
+        AK Cleaning’s cleaning service for schools delivers reliable and thorough cleaning solutions that create safe, healthy, and welcoming learning environments. With trained staff and age-appropriate hygiene practices, the service focuses on high-traffic areas such as classrooms, restrooms, and common spaces to reduce the spread of germs and maintain cleanliness. AK Cleaning helps schools provide a well-maintained setting that supports student well-being, staff comfort, and effective learning.
+      </p>
+  </div>
+  <div>
+
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+        <!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+        <path
+          d="M64 32C46.3 32 32 46.3 32 64l0 240 0 48 0 80c0 26.5 21.5 48 48 48l416 0c26.5 0 48-21.5 48-48l0-128 0-151.8c0-18.2-19.4-29.7-35.4-21.1L352 215.4l0-63.2c0-18.2-19.4-29.7-35.4-21.1L160 215.4 160 64c0-17.7-14.3-32-32-32L64 32z"
+        />
+      </svg>
+      <p>
+        AK Cleaning’s cleaning service for warehouses delivers efficient and professional cleaning solutions tailored to large, high-traffic industrial environments. With trained staff, appropriate equipment, and safety-focused procedures, the service helps maintain clean floors, organised work areas, and hygienic facilities that support smooth operations. AK Cleaning ensures warehouses remain safe, compliant, and well-maintained, contributing to productivity and a positive working environment. Our services are not limited to only the above. We offer any kind of cleaning service on request.
+      </p>
+  </div>
+</div>
